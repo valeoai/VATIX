@@ -11,7 +11,7 @@ writer_log: "./tensorboard/default/"                             # TensorBoard l
 data_folder: "./real_videos"                                     # Root data path (raw MP4 folder, latent folder, or list root depending on `data`).
 train_list: ""                                                   # Path to train split list file (one sample path per line).
 val_list: ""                                                     # Path to validation split list file.
-eval_folder: "./real_videos"                                     # Folder/list used for evaluation-only generation and metric computation, has to be mp4!
+eval_folder: ${data_folder}                                      # Folder/list used for evaluation-only generation and metric computation, has to be mp4! Defaults to `data_folder`; set it explicitly when training on latents (e.g. `natix_feat`).
 gen_eval_out_dir: ""                                             # Output directory for generated evaluation videos.
 
 # Runtime mode and execution control
