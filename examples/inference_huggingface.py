@@ -70,6 +70,9 @@ def main():
                 "vit_folder=./ckpt/huggingface_vatix/1B_traj",
                 "writer_log=",
                 "global_bsize=1",
+                # exp_name defaults to ${hydra:runtime.choices.experiment}, which is only set under @hydra.main:
+                # without it cfg_to_args fails with "HydraConfig was not set".
+                "exp_name=inference",
             ],
         )
 
